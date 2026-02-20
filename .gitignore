@@ -1,0 +1,45 @@
+# ═══════════════════════════════════════════════════════════════
+# .NET / ASP.NET Core
+# ═══════════════════════════════════════════════════════════════
+
+## Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+## NuGet
+**/packages/
+*.nupkg
+**/project.lock.json
+**/project.fragment.lock.json
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio
+.vs/
+*.csproj.user
+launchSettings.json
+
+## JetBrains Rider
+.idea/
+*.sln.iml
+
+## OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## SQLite databases (tp5 dev data)
+*.db
+*.db-shm
+*.db-wal
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt

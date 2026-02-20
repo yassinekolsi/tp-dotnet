@@ -1,0 +1,73 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+
+# ── TP1: Introduction to ASP.NET Core MVC ──
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tp1", "tp1\tp1.csproj", "{9FB93394-86F0-95B4-C43A-C75B27F7E776}"
+EndProject
+
+# ── TP2: CRUD Operations with Entity Framework Core ──
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tp2", "tp2", "{835A1E0C-6D5A-F86B-72FF-66EA99570E09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoviesCrudApp_TP2", "tp2\MoviesCrudApp.csproj", "{15F81E08-65DB-CABC-2A13-140E40E47E8C}"
+EndProject
+
+# ── TP3: Extended Models & Relationships ──
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tp3", "tp3", "{246B1F25-3E6C-4B8F-9A5C-7D4E8F9A0B1C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoviesCrudApp_TP3", "tp3\MoviesCrudApp.csproj", "{25A92F35-75EC-5C9A-0B6D-8E5F9A0B1C2D}"
+EndProject
+
+# ── TP4: Repository Pattern, Unit of Work & Services ──
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tp4", "tp4", "{346C2F36-4F7D-5D4B-1C7E-9F6A0B1C2D3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoviesCrudApp_TP4", "tp4\MoviesCrudApp.csproj", "{35B03A46-86FD-6DAB-2D7F-0A7B1C2D3E4F}"
+EndProject
+
+# ── TP5: ASP.NET Core Identity & Authentication ──
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tp5", "tp5", "{456D3A47-5A8E-6E5C-2D8A-1B8C2D3E4F5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IdentityApp", "tp5\IdentityApp\IdentityApp.csproj", "{45C14B57-97AE-7EBC-3E8A-1B9C3D4E5F6A}"
+EndProject
+
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9FB93394-86F0-95B4-C43A-C75B27F7E776}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FB93394-86F0-95B4-C43A-C75B27F7E776}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FB93394-86F0-95B4-C43A-C75B27F7E776}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FB93394-86F0-95B4-C43A-C75B27F7E776}.Release|Any CPU.Build.0 = Release|Any CPU
+		{15F81E08-65DB-CABC-2A13-140E40E47E8C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15F81E08-65DB-CABC-2A13-140E40E47E8C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15F81E08-65DB-CABC-2A13-140E40E47E8C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15F81E08-65DB-CABC-2A13-140E40E47E8C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{25A92F35-75EC-5C9A-0B6D-8E5F9A0B1C2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25A92F35-75EC-5C9A-0B6D-8E5F9A0B1C2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25A92F35-75EC-5C9A-0B6D-8E5F9A0B1C2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{25A92F35-75EC-5C9A-0B6D-8E5F9A0B1C2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35B03A46-86FD-6DAB-2D7F-0A7B1C2D3E4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35B03A46-86FD-6DAB-2D7F-0A7B1C2D3E4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35B03A46-86FD-6DAB-2D7F-0A7B1C2D3E4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35B03A46-86FD-6DAB-2D7F-0A7B1C2D3E4F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45C14B57-97AE-7EBC-3E8A-1B9C3D4E5F6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45C14B57-97AE-7EBC-3E8A-1B9C3D4E5F6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45C14B57-97AE-7EBC-3E8A-1B9C3D4E5F6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45C14B57-97AE-7EBC-3E8A-1B9C3D4E5F6A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{15F81E08-65DB-CABC-2A13-140E40E47E8C} = {835A1E0C-6D5A-F86B-72FF-66EA99570E09}
+		{25A92F35-75EC-5C9A-0B6D-8E5F9A0B1C2D} = {246B1F25-3E6C-4B8F-9A5C-7D4E8F9A0B1C}
+		{35B03A46-86FD-6DAB-2D7F-0A7B1C2D3E4F} = {346C2F36-4F7D-5D4B-1C7E-9F6A0B1C2D3E}
+		{45C14B57-97AE-7EBC-3E8A-1B9C3D4E5F6A} = {456D3A47-5A8E-6E5C-2D8A-1B8C2D3E4F5A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0F12657A-59D0-44EF-A889-24DD130302C5}
+	EndGlobalSection
+EndGlobal
